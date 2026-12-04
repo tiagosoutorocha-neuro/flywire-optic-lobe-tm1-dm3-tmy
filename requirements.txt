@@ -1,0 +1,14 @@
+# Core analysis
+numpy>=1.26,<3
+pandas>=2.2,<4
+scipy>=1.11,<2
+matplotlib>=3.8,<4
+networkx>=3.2,<4
+pyarrow>=15
+# Neuroanatomy (FlyWire skeletons and brain template)
+navis>=1.7,<2
+flybrains>=0.4
+# Notebooks
+jupyterlab>=4,<5
+ipykernel>=6
+nbconvert>=7

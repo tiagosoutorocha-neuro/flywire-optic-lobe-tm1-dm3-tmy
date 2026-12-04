@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ol-connectome"
+version = "1.0.0"
+description = "Structure-to-function analysis of the Tm1 -> Dm3 -> TmY circuit in the FlyWire Drosophila connectome"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Tiago Rocha" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
