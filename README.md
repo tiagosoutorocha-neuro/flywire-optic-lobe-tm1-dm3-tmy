@@ -1,4 +1,4 @@
-# Does wiring predict function? Structural receptive fields and the limits of a connectome in the *Drosophila* Tm1 → Dm3 → TmY circuit
+# Does wiring predict function? Structural receptive fields and the limits of a connectome in the *Drosophila* 
 
 **Tiago Rocha** · Universidade Estadual da Paraíba (UEPB) · NeuroComp / NUTES
 ORCID [0009-0003-0287-1336](https://orcid.org/0009-0003-0287-1336) · Code: [tiagosoutorocha-neuro/flywire-optic-lobe-tm1-dm3-tmy](https://github.com/tiagosoutorocha-neuro/flywire-optic-lobe-tm1-dm3-tmy)
